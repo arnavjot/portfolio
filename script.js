@@ -51,7 +51,7 @@ const DATA = {
  "about": {
   "paragraphs": [
    "I am currently a Software Development Engineer at [Hindustan Times](https://www.hindustantimes.com/). I work on the Live Hindustan app for Android and iOS, which 200K+ people use every day. My work is mostly API integration, app architecture, performance, and the screens people actually tap on.",
-   "Outside work I build backends and measure them properly: [Glimpse](https://github.com/arnavjot/glimpse), a short-video app with a Spring Boot backend that I load-tested and broke on purpose with failure drills; a [URL shortener](https://github.com/arnavjot/url-shortener) that held 500 requests a second; and [DocRetrieve](https://github.com/arnavjot/document-retrieval-system), a RAG app that answers questions about your PDFs with page citations.",
+   "Outside work I build backends and measure them properly: [Glimpse](https://github.com/arnavjot/glimpse), a short-video app with a Spring Boot backend that I load-tested and broke on purpose with failure drills; a [URL shortener](https://github.com/arnavjot/url-shortener) that held 500 requests a second; and [DocRetrieve](https://github.com/arnavjot/DocRetrieve), a RAG app that answers questions about your PDFs with page citations.",
    "Before this, I studied Computer Science and Engineering at Thapar Institute of Engineering and Technology."
   ],
   "techIntro": "Here are some technologies I have been working with:",
@@ -215,7 +215,7 @@ const DATA = {
     "React",
     "Docker"
    ],
-   "url": "https://github.com/arnavjot/document-retrieval-system"
+   "url": "https://github.com/arnavjot/DocRetrieve"
   },
   {
    "label": "Chrome extension, Sep 2026",
