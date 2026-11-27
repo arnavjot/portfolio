@@ -51,14 +51,17 @@ const DATA = {
  "about": {
   "paragraphs": [
    "I am currently a Software Development Engineer at [Hindustan Times](https://www.hindustantimes.com/). I work on the Live Hindustan app for Android and iOS, which 200K+ people use every day. My work is mostly API integration, app architecture, performance, and the screens people actually tap on.",
+   "Outside work I build backends and measure them properly: [Glimpse](https://github.com/arnavjot/glimpse), a short-video app with a Spring Boot backend that I load-tested and broke on purpose with failure drills; a [URL shortener](https://github.com/arnavjot/url-shortener) that held 500 requests a second; and [DocRetrieve](https://github.com/arnavjot/document-retrieval-system), a RAG app that answers questions about your PDFs with page citations.",
    "Before this, I studied Computer Science and Engineering at Thapar Institute of Engineering and Technology."
   ],
   "techIntro": "Here are some technologies I have been working with:",
   "tech": [
    "Java",
    "Kotlin",
+   "Python",
    "C++",
    "SQL",
+   "TypeScript",
    "Android SDK",
    "MVVM",
    "Retrofit",
@@ -66,6 +69,14 @@ const DATA = {
    "ExoPlayer",
    "WorkManager",
    "Firebase",
+   "Room",
+   "Media3",
+   "Spring Boot",
+   "FastAPI",
+   "PostgreSQL",
+   "Redis",
+   "Docker",
+   "React",
    "REST APIs",
    "Git",
    "MySQL",
@@ -161,7 +172,53 @@ const DATA = {
  },
  "projects": [
   {
-   "label": "Chrome extension, 2026",
+   "label": "Nov 2026",
+   "title": "Glimpse",
+   "description": "A short-video app, Java end to end: a swipe feed with one shared ExoPlayer and Media3 preloading, offline-first on Room and WorkManager, and a Spring Boot backend with pre-signed S3 uploads, an ffmpeg worker, a For You ranking with an A/B test, and Redis rate limits. On a real phone, preloading cut median time-to-first-frame from 290 to 196 ms; the backend held ~1,100 requests a second with feed p99 under 12 ms, and failure drills lost no events.",
+   "tags": [
+    "Java",
+    "Android",
+    "Media3",
+    "Spring Boot",
+    "PostgreSQL",
+    "Redis",
+    "ffmpeg",
+    "k6"
+   ],
+   "url": "https://github.com/arnavjot/glimpse"
+  },
+  {
+   "label": "Oct 2026",
+   "title": "URL shortener with click analytics",
+   "description": "A full-stack URL shortener: redirects served from a Redis cache, every API key rate-limited by an atomic Lua token bucket, and every click counted exactly once even when a worker crashes. Held 500 redirects a second with zero failures (p95 2.2 ms) in a k6 load test.",
+   "tags": [
+    "FastAPI",
+    "PostgreSQL",
+    "Redis",
+    "React",
+    "TypeScript",
+    "Prometheus",
+    "Grafana",
+    "k6"
+   ],
+   "url": "https://github.com/arnavjot/url-shortener"
+  },
+  {
+   "label": "Jul 2026",
+   "title": "DocRetrieve",
+   "description": "Ask questions about your PDFs and get answers that cite the file and page. A RAG pipeline with semantic chunking, ChromaDB and Gemini, with personal data redacted before anything reaches the model, prompt-injection defences, and its own retrieval eval.",
+   "tags": [
+    "FastAPI",
+    "LangChain",
+    "ChromaDB",
+    "Gemini",
+    "React",
+    "Docker"
+   ],
+   "url": "https://github.com/arnavjot/document-retrieval-system"
+  },
+  {
+   "label": "Chrome extension, Sep 2026",
    "title": "LeetLog",
    "description": "A Chrome extension that lets you write notes on any LeetCode problem and commit them to your own GitHub repo. Sign-in uses the GitHub OAuth device flow, with no server in between.",
    "tags": [
@@ -283,7 +340,7 @@ const DATA = {
  ],
  "recognition": [
   {
-   "title": "Insta Award, 4 times.",
+   "title": "Insta Award, 5 times.",
    "detail": "Monthly award at Hindustan Times for ownership and delivery."
   },
   {
@@ -291,7 +348,7 @@ const DATA = {
    "detail": "Advanced to Level 2."
   },
   {
-   "title": "300+ DSA problems",
+   "title": "400+ DSA problems",
    "detail": "solved across platforms."
   },
   {
