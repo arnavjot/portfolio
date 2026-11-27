@@ -253,7 +253,7 @@ const DATA = {
     "MongoDB",
     "Graph algorithms"
    ],
-   "url": "https://github.com/arnavjot/dijkstra-algo"
+   "url": "https://github.com/arnavjot/shortest-route"
   }
  ],
  "art": {
