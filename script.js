@@ -230,15 +230,6 @@ const DATA = {
    "url": "https://github.com/arnavjot/leetlog"
   },
   {
-   "label": "Capstone, 2023 to 2024",
-   "title": "Deepfake detection with Xception and BiLSTM",
-   "description": "A deep learning model that classifies manipulated videos, using Xception for each frame and a BiLSTM for how frames change over time.",
-   "tags": [
-    "Deep learning",
-    "Computer vision"
-   ]
-  },
-  {
    "label": "Dec 2024",
    "title": "Medicine price comparison",
    "description": "A web app for comparing medicine prices across pharmacies, with live search suggestions, JWT login and favourites. Built on a Node.js and Express API.",
